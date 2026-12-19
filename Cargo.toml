@@ -1,0 +1,14 @@
+[package]
+name = "hermod"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-3.0-only"
+description = "adb-style command line tool for PantheonOS and other Linux phones, over SSH on USB"
+repository = "https://github.com/n1th1n-19/hermod"
+
+[dependencies]
+
+[profile.release]
+strip = true
+lto = true
